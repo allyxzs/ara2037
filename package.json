@@ -1,0 +1,15 @@
+{
+  "name": "ara2037",
+  "version": "1.0.0",
+  "description": "ARA 2037 Ocean Cleanup Robot Scenarios \u2014 trilingual EN/PT/ES local planner, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "test": "node --test tests/*.test.ts"
+  }
+}
