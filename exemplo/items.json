@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Gyre core",
+      "demand": 14.2,
+      "capacity": 15.0,
+      "urgency": 5
+    },
+    {
+      "name": "River plume",
+      "demand": 9.8,
+      "capacity": 12.0,
+      "urgency": 4
+    },
+    {
+      "name": "Harbor mouth",
+      "demand": 4.1,
+      "capacity": 8.0,
+      "urgency": 2
+    },
+    {
+      "name": "Boom line east",
+      "demand": 7.6,
+      "capacity": 8.0,
+      "urgency": 4
+    },
+    {
+      "name": "Boom line west",
+      "demand": 5.9,
+      "capacity": 8.0,
+      "urgency": 3
+    },
+    {
+      "name": "Sorting barge",
+      "demand": 11.5,
+      "capacity": 12.0,
+      "urgency": 5
+    }
+  ]
+}
